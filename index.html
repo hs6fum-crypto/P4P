@@ -1355,7 +1355,7 @@ https://github.com/nodeca/pako/blob/main/LICENSE
     return {person:p,record:rec,rows:rows,month:selectedMonth,monthName:monthLabel(selectedMonth),fiscalYear:beFiscalForMonth(selectedMonth),total:totalPoints(p,rec)};
   }
   function signatureFooter(profile) {
-    var name=String(profile&&profile.signatory||''),role=String(profile&&profile.signatoryRole||''),directorTitle='ผู้อำนวยการโรงพยาบาลพรหมพิราม',isDirector=name.indexOf(directorTitle)>=0||role.indexOf(directorTitle)>=0;
+    var name=String(profile&&profile.signatory||''),role=String(profile&&profile.signatoryRole||''),directorTitle='ผู้อำนวยการโรงพยาบาลพรหมพิราม',isDirector=name.indexOf(directorTitle)>=0||role.indexOf(directorTitle)>=0||name.indexOf('นายพุฒิรักษ์ รักษ์ย่อง')>=0||role.indexOf('รักษาการในตำแหน่ง')>=0;
     if(isDirector)return {nameLine:'(นายพุฒิรักษ์ รักษ์ย่อง)',positionLine:'นายแพทย์ชำนาญการพิเศษ (ด้านเวชกรรมป้องกัน) รักษาการในตำแหน่ง',roleLine:directorTitle};
     return {nameLine:'('+name+')',positionLine:String(profile&&profile.position||''),roleLine:role};
   }
